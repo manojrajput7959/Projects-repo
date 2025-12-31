@@ -1,0 +1,25 @@
+// Ques: 1 check odd even
+
+//  let value = prompt ("enter the number")
+//  console.log("user input:",value)
+
+//   if(value % 2 === 0){
+//     console.log(value +  " : is even number")
+//   }
+
+//   else if(value % 2 !== 0){
+//     console.log(value + " :  is odd number")
+//   }
+ 
+
+// Ques : 2 Convert Fahrenheit into celsius
+
+let Temp = prompt("enter the temperature in Fahrenheit")
+console.log("Temperature is : " + Temp)
+
+  let Cel = Temp - 32 * 5/9
+  console.log(Cel)
+
+
+
+  
